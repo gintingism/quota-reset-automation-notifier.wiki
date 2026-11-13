@@ -26,6 +26,6 @@ The Chrome Extension reads `gemini.google.com/usage` in the background using an 
 ## What the Popup Shows
 
 - **Gemini Web**: 5h session ring (remaining % + live reset countdown) and weekly limit bar with countdown.
-- **Antigravity**: Pool rows with remaining %, mini bar, and live 5h reset countdown (fetched from `GET /api/quota/latest`).
-- **GitHub Copilot**: Plan badge, remaining AI credits, % bar, and monthly reset countdown.
+- **Antigravity**: Dedicated card with the Antigravity logo, plan tier badge, pool rows (`Gemini Models`, `Claude and GPT`, `Gemini 4 Argon`), remaining %, mini bar, and live 5h reset countdown (fetched from `GET /api/quota/latest`).
+- **GitHub Copilot**: Dedicated card with the GitHub logo, plan badge, remaining AI credits, % bar, and monthly reset countdown.
 - **ID | EN Toggle**: Switches UI language between Indonesian and English (`chrome.storage.local` key `uiLang`).
